@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warung Senja — Coffee for Ghosts</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="topbar">
+    <div id="progress" title="Progres malam">Tamu 0/3 · Tengah Malam</div>
+    <div id="topbtns">
+      <button id="btn-help" title="Daftar hotspot (H)">?</button>
+      <button id="btn-mute" title="Suara (M)">♪</button>
+    </div>
+  </div>
+
+  <div id="hover-label"></div>
+
+  <div id="dialogue" class="hidden">
+    <div id="speaker"></div>
+    <div id="dlg-text"></div>
+    <div id="choices"></div>
+    <div id="dlg-hint">klik untuk lanjut · Esc tutup</div>
+  </div>
+
+  <div id="inventory">
+    <div id="inv-label">Tas Rara</div>
+    <div id="inv-items"></div>
+    <div id="inv-hint">klik item, lalu klik tempatnya</div>
+  </div>
+
+  <div id="title-screen">
+    <div class="title-inner">
+      <div class="title-kicker">sebuah point-and-click adventure</div>
+      <h1>WARUNG<br>SENJA</h1>
+      <div class="title-sub">— Coffee for Ghosts —</div>
+      <p class="title-desc">Warung kopi kecil di gang Jakarta yang hanya buka lewat tengah malam — untuk hantu. Kamu Rara, baristanya. Tiga hantu datang malam ini, masing-masing merindukan satu rasa dari masa hidupnya. Seduh yang tepat, dan bantu mereka pergi dengan tenang.</p>
+      <div class="title-btns">
+        <button id="btn-start">Mulai Malam</button>
+        <button id="btn-how">Cara Bermain</button>
+      </div>
+      <div id="howto" class="hidden">
+        <p><b>Klik</b> sebuah tempat — Rara berjalan ke sana, lalu beraksi. <b>Klik item</b> di tas, lalu klik tempat atau item lain untuk memakainya. Arahkan kursor ke benda untuk melihat namanya. <b>Esc</b> menutup dialog, <b>M</b> bisu, <b>H</b> daftar tempat.</p>
+        <p>Seduh kopi dari cerita, bukan asal campur. Oyen si kucing mengingat segalanya — termasuk kesalahanmu.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="ending-screen" class="hidden">
+    <div class="title-inner">
+      <div class="title-kicker">fajar merekah di ujung gang</div>
+      <h1>FAJAR</h1>
+      <p class="title-desc" id="ending-text">Terima kasih, Rara.</p>
+      <div class="title-btns">
+        <button id="btn-again">Main Lagi</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
